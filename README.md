@@ -2,8 +2,7 @@
 
 pipenv-purifier keeps Pipenv's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 Pipfile.lock pins every package with the hashes of all of its files.
 `pipenv-purifier lock` adds what a sandboxed build also needs, in
